@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dcuhvt4i72icx"]
+
+[ext_resource type="Script" uid="uid://bm2s4p6jcc6op" path="res://scripts/item_grid.gd" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://brr3vjmgtgx48" path="res://scripts/inventory.gd" id="1_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://bie6cpf48vubh" path="res://scenes/inventory_slot.tscn" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://hoofog1q8bej" path="res://scenes/inventory_item.tscn" id="2_tbgi4"]
+[ext_resource type="Script" uid="uid://w7q74hqog62m" path="res://scripts/item_data.gd" id="2_tefeu"]
+[ext_resource type="Texture2D" uid="uid://oqucs0t6q2c8" path="res://assets/item_5.png" id="3_tefeu"]
+[ext_resource type="Texture2D" uid="uid://bmrn1bjd27j2a" path="res://assets/item_4.png" id="4_o6xl0"]
+
+[sub_resource type="Resource" id="Resource_tipki"]
+script = ExtResource("2_tefeu")
+name = "test "
+texture = ExtResource("3_tefeu")
+dimensions = Vector2i(2, 2)
+metadata/_custom_type_script = "uid://w7q74hqog62m"
+
+[sub_resource type="Resource" id="Resource_85g3d"]
+script = ExtResource("2_tefeu")
+name = "test2"
+texture = ExtResource("4_o6xl0")
+dimensions = Vector2i(2, 1)
+metadata/_custom_type_script = "uid://w7q74hqog62m"
+
+[node name="main" type="Control" unique_id=1621509926]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Inventory" type="PanelContainer" parent="." unique_id=632402184]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_jyhfs")
+items = Array[ExtResource("2_tefeu")]([SubResource("Resource_tipki"), SubResource("Resource_85g3d")])
+inventory_item_scene = ExtResource("2_tbgi4")
+
+[node name="ItemGrid" type="GridContainer" parent="Inventory" unique_id=1829715777]
+layout_mode = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+script = ExtResource("1_0wfyh")
+inventory_slot_scene = ExtResource("2_sugp2")
+dimensions = Vector2i(4, 4)

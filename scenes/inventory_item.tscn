@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://hoofog1q8bej"]
+
+[ext_resource type="Script" uid="uid://dljowwkmtr5tg" path="res://scripts/inventory_item.gd" id="1_u4rwp"]
+
+[node name="InventoryItem" type="Sprite2D" unique_id=1616034103]
+script = ExtResource("1_u4rwp")
