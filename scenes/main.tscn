@@ -27,6 +27,10 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 108.0
+offset_top = 161.0
+offset_right = 108.0
+offset_bottom = 161.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -44,4 +48,4 @@ theme_override_constants/h_separation = 0
 theme_override_constants/v_separation = 0
 script = ExtResource("1_0wfyh")
 inventory_slot_scene = ExtResource("2_sugp2")
-dimensions = Vector2i(4, 4)
+dimensions = Vector2i(3, 4)
