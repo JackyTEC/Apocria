@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://b6np0b38slbyy"]
 
 [ext_resource type="Script" uid="uid://t5ganswyehx" path="res://scenes/camera_rig.gd" id="1_nnsk1"]
-[ext_resource type="Script" uid="uid://dy0d7bxav7w7n" path="res://scenes/free_cam.gd" id="2_rwgxs"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_thjfm"]
 
@@ -72,11 +71,7 @@ script = ExtResource("1_nnsk1")
 transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
 
 [node name="Camera3D" type="Camera3D" parent="CameraRig/Pitch" unique_id=720223413]
-transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 5.9604645e-08, 0, -5.9604645e-08, 1, 0, 7.6293945e-06, 29.999992)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 30)
 projection = 1
 size = 12.0
 far = 100.0
-
-[node name="FreeCam" type="Camera3D" parent="." unique_id=723754304]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 12)
-script = ExtResource("2_rwgxs")
